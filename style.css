@@ -1,0 +1,242 @@
+/* ===== Brand & Theme (Haravan blue) ===== */
+:root{
+    --bg:#f6f8fb;
+    --card:#ffffff;
+    --fg:#1f2937;
+    --muted:#6b7280;
+    --accent:#0072BC; /* Haravan blue */
+    --accent2:#00A0E9;
+    --line:#e5e7eb;
+    --shadow:0 10px 24px rgba(16,24,40,.06);
+  }
+  
+  .dark{
+    --bg:#0b1220;
+    --card:#0f172a;
+    --fg:#e5e7eb;
+    --muted:#9aa4b2;
+    --accent:#5fb3ff;
+    --accent2:#7fc8ff;
+    --line:#1f2a44;
+    --shadow:none;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font-family:"Inter","Poppins", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    line-height:1.6;
+    letter-spacing:.2px;
+    transition:background .25s ease,color .25s ease;
+  }
+  
+  /* ===== Toolbar ===== */
+  .toolbar{
+    max-width:1100px;
+    margin:16px auto 10px;
+    padding:0 12px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:8px;
+  }
+  .toolbar .tag{
+    display:inline-block;
+    font-size:.85rem;
+    border:1px solid var(--line);
+    padding:6px 10px;
+    border-radius:999px;
+    background:var(--card);
+  }
+  .toolbar .right{display:flex; gap:8px}
+  .toolbar button{
+    border:1px solid transparent;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    color:#fff;
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:transform .06s ease,opacity .2s ease;
+  }
+  .toolbar button:hover{opacity:.9}
+  .toolbar button:active{transform:scale(.98)}
+  
+  /* ===== Masthead ===== */
+  .masthead{
+    background:linear-gradient(135deg, rgba(0,114,188,.08), rgba(0,160,233,.12));
+    border-bottom:1px solid var(--line);
+  }
+  .masthead-inner{
+    max-width:1100px; margin:0 auto; padding:18px 12px; display:flex; gap:16px; align-items:center;
+  }
+  .avatar{
+    width:120px; height:120px; border-radius:50%; object-fit:cover;
+    border:3px solid #fff; box-shadow:var(--shadow); background:#ddd;
+  }
+  .intro .name{margin:0 0 6px; font-size:1.8rem; color:var(--accent)}
+  .intro .role{margin:0 0 8px; color:var(--muted); font-weight:600}
+  .contact{list-style:none; padding:0; margin:0; display:flex; gap:12px; flex-wrap:wrap}
+  .contact a{color:var(--accent); text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  
+  /* ===== Layout ===== */
+  .cv{
+    max-width:1100px;
+    margin:18px auto 32px;
+    padding:0 12px 24px;
+    display:grid;
+    grid-template-columns: 320px 1fr;
+    gap:18px;
+  }
+  
+  .sidebar{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+    padding:22px;
+    position:sticky;
+    top:16px;
+    height:fit-content;
+  }
+  
+  .content{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+  }
+  
+  .block{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    box-shadow:var(--shadow);
+    padding:22px;
+  }
+  
+  h1,h2{margin:0 0 8px}
+  h2{
+    font-size:1.05rem;
+    letter-spacing:.3px;
+    display:flex; align-items:center; gap:8px;
+    position:relative;
+    color:var(--fg);
+  }
+  h2::after{
+    content:"";
+    flex:1; height:1px; background:var(--line);
+    margin-left:8px; opacity:.8;
+  }
+  
+  ul{margin:8px 0 0 18px; padding:0}
+  ul li{margin:6px 0}
+  
+  .skills{list-style:none; margin-left:0}
+  .skills li{margin:10px 0}
+  .skills li span{font-weight:700}
+  .skills li em{color:var(--muted); font-style:normal; display:block;}
+  
+  /* Items */
+  .item + .item{margin-top:16px}
+  .item-head{
+    display:flex; align-items:center; justify-content:space-between; gap:12px;
+    margin-bottom:6px;
+  }
+  .item-head .meta{color:var(--muted); font-size:.9rem}
+  
+  /* ===== Ảnh rải đều ===== */
+  .inline-photo{
+    margin:12px 0 0;
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+    background:var(--card);
+    box-shadow:var(--shadow);
+  }
+  .inline-photo img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    display:block;
+  }
+  .inline-photo figcaption{
+    padding:8px 10px;
+    font-size:.9rem;
+    color:var(--muted);
+  }
+  
+  /* Banner rộng ở cuối nội dung phải */
+  .banner-photo{
+    margin-top:14px;
+    border:1px solid var(--line);
+    border-radius:12px;
+    overflow:hidden;
+    background:var(--card);
+    box-shadow:var(--shadow);
+  }
+  .banner-photo img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    display:block;
+  }
+  .banner-photo figcaption{
+    padding:10px 12px;
+    font-size:.95rem;
+    color:var(--muted);
+  }
+  
+  /* Ảnh nhỏ trong sidebar */
+  .side-photos .side-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap:10px;
+  }
+  .side-photos img{
+    width:100%;
+    height:90px;
+    object-fit:cover;
+    border-radius:10px;
+    border:1px solid var(--line);
+    background:var(--card);
+    cursor:pointer;
+  }
+  
+  /* Lightbox */
+  dialog#lightbox{
+    border:none; padding:0; border-radius:12px; background:var(--card); color:var(--fg);
+    box-shadow:0 20px 50px rgba(0,0,0,.4);
+    max-width:min(90vw, 1000px);
+  }
+  #lightbox::backdrop{background:rgba(0,0,0,.6)}
+  #lightbox img{width:100%; height:auto; display:block; border-bottom:1px solid var(--line)}
+  #lightbox p{margin:0; padding:10px 14px; color:var(--muted)}
+  #closeLightbox{margin:10px; padding:8px 12px; border-radius:10px; border:1px solid var(--line); background:var(--bg); cursor:pointer}
+  
+  /* Links */
+  a{color:var(--accent); text-decoration:none}
+  a:hover{opacity:.9; text-decoration:underline}
+  
+  /* ===== Responsive ===== */
+  @media (max-width: 900px){
+    .cv{grid-template-columns:1fr}
+    .sidebar{position:relative; top:auto}
+    .inline-photo img{ height:180px; }
+    .banner-photo img{ height:220px; }
+  }
+  
+  /* ===== Print (PDF) ===== */
+  @media print{
+    body{background:#fff}
+    .toolbar,.masthead{display:none}
+    .cv{max-width:100%; padding:0; gap:12px}
+    .sidebar,.block{
+      box-shadow:none; border-radius:10px; border-color:#ddd
+    }
+    a{color:#000; text-decoration:none}
+  }
+  
